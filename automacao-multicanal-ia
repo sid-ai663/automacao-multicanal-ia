@@ -1,0 +1,8 @@
+cd /home/ubuntu/automacao-multicanal-ia
+
+git config --global user.email "sidneywinchester63@gmail.com"
+git config --global user.name "Sidney Winchester"
+
+git remote add origin https://github.com/sidneywinchester63/automacao-multicanal-ia.git
+git branch -M main
+git push -u origin main
